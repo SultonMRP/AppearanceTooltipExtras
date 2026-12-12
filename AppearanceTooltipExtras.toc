@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: AppearanceTooltipExtras
+## Notes: Needs AppearanceTooltip. Scale slider for its 3D preview (10–100%).
+## Author: SultonMRP, Cursor Grok
+## Version: 1.0.0
+## Dependencies: AppearanceTooltip
+## SavedVariables: AppearanceTooltipExtrasDB
+## IconAtlas: poi-transmogrifier
+## Category: Collections
+## AllowLoadGameType: camelot, mainline
+## X-Compatible-With: forever
+
+AppearanceTooltipExtras.xml
+AppearanceTooltipExtras.lua
